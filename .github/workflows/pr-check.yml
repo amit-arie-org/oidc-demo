@@ -1,0 +1,10 @@
+name: pr-check
+on:
+  pull_request_target:
+    types: [labeled]
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "dummy check, does not read pull request code"
